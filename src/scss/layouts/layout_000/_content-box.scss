@@ -1,0 +1,56 @@
+.display-none {
+    display: none;
+}
+
+.col {
+    padding: 0 12px;
+}
+
+.post {
+  padding: 50px 0; 
+
+ &__right{
+        display: flex;
+flex-direction: column;
+ }
+
+&__text_yellow {
+    color: $yellow;
+}
+
+&__title{
+    font-weight: 800px;
+}
+
+&__button {
+    background: $bgNavPhone;
+    padding: 0 24px;
+    align-self: center;
+    border-radius: 4px;
+    color: $white;
+    margin-top: 24px;
+    margin-bottom: 40px;
+}
+
+   &__before {
+     &_title {
+            margin-bottom: -7px;
+            margin-top: 25px;
+        }
+    @include before ("before.png") {
+    }
+   }
+   &__before2 {
+    @include before ("before2.png") {
+    }
+   }
+   &__before3 {
+    @include before ("before3.png") {
+    }
+
+     }
+    }
+
+    .box-img__img{
+        display: none;
+    }

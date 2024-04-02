@@ -73,3 +73,20 @@
 @mixin cssvar($name, $value: "", $prefix: beetroot) {
   --#{$prefix}-#{$name}: #{$value};
 }
+
+@mixin before($img) {
+  & {
+    position: relative;
+    padding-left: 66px;
+  }
+  &::before{
+    content: "";
+    position: absolute;
+    background: url(#{$i}#{$img}) no-repeat;
+    width: 50px;
+    height: 50px;
+    top: 30px;
+    left: 0;
+    @content;
+  }
+}

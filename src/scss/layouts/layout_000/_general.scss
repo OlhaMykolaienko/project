@@ -1,3 +1,8 @@
+/* BASE ------------------------------------------------- */
+* {
+  box-sizing: border-box;
+}
+
 html {
   font-size: cssvar(font-size);
 }
@@ -5,10 +10,38 @@ html {
 body {
   font-family: cssvar(font-family);
   font-size: 1rem;
+  min-height: 100vh;
+  margin: 0;
 }
-
+// .container-bg {
+//   background: url(#{$i}background_logo.jpg) no-repeat;
+// }
 .container {
   max-width: 1200px;
   margin: auto;
-  padding: 0 12px;
+  // padding: 0 12px;
 }
+
+// .svg-link {
+//   width: 30px;
+//   height: 30px;
+// }
+
+
+.fluid-box__img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  vertical-align: top;
+} /* ===foto */
+
+
+
+
+// .container__slogan {
+//   background: cssvar(bg-slogan);
+//   text-align: center;
+//   padding: 20px 0px;
+//   margin-left: -12px;
+//   margin-right: -12px;
+// }

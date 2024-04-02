@@ -1,8 +1,9 @@
 //fonts
-$google-font: "https://fonts.googleapis.com/css?family=Ubuntu:400,500";
+$google-font: 'https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap';
+
 $prefix: prefix- !default;
 $baseFontSize: 16px;
-$baseFontFamily: "Ubuntu", sans-serif;
+$baseFontFamily: "Nunito Sans", sans-serif;
 $mediumFontWeight: 500;
 
 $mobilePadding: (12px / $baseFontSize) * 1rem;
@@ -10,7 +11,7 @@ $desktopPadding: 1rem;
 
 // Paths
 
-$imagesPath: "../i/";
+$i: "../i/";
 $fontsPath: "../fonts/";
 $usersFilesPath: "../userfiles/";
 
@@ -23,6 +24,11 @@ $purple: #6f42c1 !default;
 $pink: #d63384 !default;
 $red: #dc3545 !default;
 
+
+
+$bgNavPhone: rgba(26, 62, 62, 1);
+$yellow: rgba(242, 190, 34, 1);
+
 $cssvars: (
   "font-family": $baseFontFamily,
   "font-size": $baseFontSize,
@@ -33,4 +39,7 @@ $cssvars: (
   "purple": $purple,
   "pink": $pink,
   "red": $red,
+
+  "bg-nav-phone": $bgNavPhone,
+  "yellow": $yellow,
 ) !default;
