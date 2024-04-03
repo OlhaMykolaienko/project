@@ -1,0 +1,72 @@
+.nav-wrap {
+flex-wrap: wrap;
+}
+
+.nav-img-basket {
+  margin-top: 40px;
+  
+}
+
+.nav-toggle-label {
+  display: none;
+}
+.nav-img__logo{
+  // order: -1;
+}
+.nav-box2 {
+  display: flex;
+  justify-content: center;
+  // order: -1;
+list-style: none;
+width: 100%;
+padding: 0;
+
+
+  
+    &__link {
+      display: inline-block;
+            text-decoration: none;
+            padding: 0.75rem 0.75rem;
+            color: $white;
+    }
+    &__item {
+      flex-shrink: 0;
+    }
+
+
+    &__button {
+      padding: 12px 24px 12px 24px;
+      border-radius: 4px;
+      color: $white;
+      background: $bgNavPhone;
+      margin-top: 0;
+      margin-left: 20px;
+    }
+  }
+
+
+.header-div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  z-index: 0;
+  bottom: 0;
+  margin: 0 30px;
+
+  &__text {
+    color: $white;
+    font-family: next art;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 42px;
+  }
+
+  &__button {
+    background-color: $white;
+    padding: 16px 36px 16px 36px;
+    border-radius: 4px;
+    width: 70%;
+    margin: 20px 0;
+  }
+}

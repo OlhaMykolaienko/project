@@ -1,0 +1,67 @@
+.header-box {
+  background: none;
+  background-size: cover;
+  width: 100%;
+  max-width: 100%;
+  height: 100vh;
+}
+
+.nav-img-basket {
+  margin-top: 40px;
+}
+
+.nav {
+  // left: 19%;
+  // top: 9%;
+
+  &-box {
+    
+  }
+}
+
+.nav-img__logo{
+  order: -1;
+}
+.nav-box2 {
+ width: auto;
+  order: -1;
+  margin-top: 67px;
+
+    &__link {
+            padding: 0.75rem 1rem;
+
+       &:hover {
+      color: $yellow;
+    }     
+    }
+
+    &__button:hover {
+      color: $yellow;
+    }
+  }
+
+.header-div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  z-index: 0;
+  bottom: 0;
+  margin: 0 30px;
+
+  &__text {
+    color: $white;
+    font-family: next art;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 42px;
+  }
+
+  &__button {
+    background-color: $white;
+    padding: 16px 36px 16px 36px;
+    border-radius: 4px;
+    width: 70%;
+    margin: 20px 0;
+  }
+}

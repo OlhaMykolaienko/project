@@ -1,0 +1,28 @@
+.footer {
+background: $bgNavPhone;
+color: $white;
+
+&-section{
+    // display: flex;
+    // flex-direction: column;
+
+&__ul {
+    &_li {
+list-style: none;
+    }
+   &_link {
+    display: inline-block;
+          text-decoration: none;
+        //   padding: 0.75rem 0.75rem;
+  }   
+}
+  
+
+}
+
+
+}
+
+.foter-section2 {
+    background: $black;
+}

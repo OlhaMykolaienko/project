@@ -1,0 +1,39 @@
+.display-none {
+    display: initial;
+}
+
+.post {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+
+&__button {
+    background: $bgNavPhone;
+    padding: 0 24px;
+    align-self: center;
+    border-radius: 4px;
+    color: $white;
+    margin-top: 24px;
+    margin-bottom: 40px;
+}
+    }
+    .box {
+        grid-column: 1; 
+        margin-top: -150px;
+     
+    }
+    .grid-text{
+        grid-column: 2; 
+          height: 0; 
+         width: 80%;
+         padding-top: 130px;
+         padding-left: 80px;
+    }
+    .box2 {
+        grid-area: "img"; 
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-bottom: 80px;
+        margin-top: 20px;
+    }

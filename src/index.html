@@ -14,11 +14,21 @@
   <header class="header-box">
     <h1 class="header-box__title"><span class="sr-only">Румтибет</span></h1>
     <div class="nav-wrap">
-      <img class="nav-img" src="i/logo.png" alt="">
+      <img class="nav-img nav-img__logo" src="i/logo.png" alt="">
       <img class="nav-img nav-img-basket" src="i/basket.png" alt="">
       <input type="checkbox" id="nav-toggle" class="nav-toggle" />
       <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
     
+      <ul class="nav-box2">
+    <li class="nav-box2__item"><a href="#" class="nav-box2__link">Главная</a></li>
+    <li class="nav-box2__item"><a href="#" class="nav-box2__link">Про гида</a></li>
+    <li class="nav-box2__item"><a href="#" class="nav-box2__link">Программа тура</a></li>
+    <li class="nav-box2__item"><a href="#" class="nav-box2__link">Стоимость</a></li>
+    <li class="nav-box2__item"><a href="#" class="nav-box2__link">Блог</a></li>
+    <li class="nav-box2__item"><a href="#" class="nav-box2__link">Контакты</a></li>
+    <li class="nav-box2__item"><button class="nav-box2__button">Консультация</button></li>  
+  </ul>
+
     <nav class="nav">
       <ul class="nav-box">
         <li class="nav-box__item"><a href="#" class="nav-box__link">Главная</a></li>
@@ -31,16 +41,38 @@
       </ul>
     </nav> 
    </div>
+   
+   
+
    <div class="header-div">
     <span class="header-div__text">Насладись прогулкой в горы
       с командой единомышленников</span>
       <button class="header-div__button"><span class="header-div__button_text">Найти программу</span></button>
-   </div>
-    <!-- <svg class="svg-link">
-          <use xlink:href="i/grili.svg"></use>
-        </svg> -->
-   
+ <!-- <div>
     
+      <input type="date" id="dt" class="dt" name="trip-start" value="Дата похода" min="2024-05-01" max="2025-05-01" />
+   <label for="dt" class="dt-label"><span>Дата похода</span></label>
+    <form action="">
+   <label for="locations"></label>
+   <select id="locations" name="locations">
+    <option value="">Локация для тура</option>
+    <option value="Озеро возле гор">Озеро возле гор</option>
+    <option value="Ночь в горах">Ночь в горах</option>
+    <option value="Йога в горах">Йога в горах</option>
+   </select></form>
+
+   <form action="">
+    <label for="members"></label>
+    <select id="members" name="members">
+     <option disabled>Участники</option>
+     <option value="Озеро возле гор">1</option>
+     <option value="Ночь в горах">Ночь в горах</option>
+     <option value="Йога в горах">Йога в горах</option>
+    </select></form>
+   </div> -->
+
+   </div>
+     
   </header><!-- </header -->
    
 
@@ -49,7 +81,7 @@
 
       <div class="col">
         <article class="post">
-          <div class="post__right">
+          <div class="post__right grid-text">
             <span class="post__text_yellow">о нашем походе</span>
             <h2 class="post__title">Исследуйте все горные массивы мира вместе c нами</h2>
             <span class="post__text">Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Hampden-Sydney, штат Вирджиния, взял одно из самых странных слов в Lorem Ipsum, "consectetur"и занялся его поисками в классической латинской литературе.</span>
@@ -68,7 +100,7 @@
         </article>  <!--1 article -->
 
         <article class="post">
-          <div class="post__right">
+          <div class="post__right grid-text2">
             <span class="post__text_yellow">наше предложение</span>
             <h2 class="post__title">Лучшие программы для тебя</h2>
             <span class="post__text">Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа.</span>
@@ -89,6 +121,7 @@
                 <p class="post__button_text">Стоимость программ</p>
               </button>
           </div>
+          <div class="box2">
           <div class="fluid-box">
             <img class="fluid-box__img display-none" src="i/img-section2.jpg" alt="">
           </div>
@@ -101,10 +134,63 @@
           <div class="fluid-box">
             <img class="fluid-box__img display-none" src="i/img4-section2.jpg" alt="">
           </div>
+        </div>
         </article>  <!--2 article -->
       </div> <!-- col col-left  -->
       </div>  <!-- content-box  -->
       
+      <footer class="footer">
+        <div class="foter-section">
+          <h3 class="foter-section__title">Компания «РумТибет»</h3>
+          <p class="foter-section__text">Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Hampden-Sydney.</p>
+          <a href="#" class="foter-section__link">info@domain.com</a>
+          <a href="#" class="foter-section__link">+380 456-78-90</a>
+          <div class="foter-svg">
+            <svg class="footer-svg_icon">
+              <use xlink:href="i/sprite.svg#nav"></use>
+            </svg>
+            <svg class="footer-svg_icon">
+              <use xlink:href="i/sprite.svg#nav"></use>
+            </svg>
+            <svg class="footer-svg_icon">
+              <use xlink:href="i/sprite.svg#nav"></use>
+            </svg>
+            <svg class="footer-svg_icon">
+              <use xlink:href="i/sprite.svg#nav"></use>
+            </svg>
+          </div> 
+        </div>
+
+        <div class="foter-section">
+          <h3  class="foter-section__title">Наши услуги</h3>
+          <ul  class="foter-section__ul">
+            <li  class="foter-section__ul_li"><a href="#" class="foter-section__ul_link">Прогулки в горы летом</a></li>
+            <li  class="foter-section__ul_li"><a href="#" class="foter-section__ul_link">Зимние походы в горы</a></li>
+            <li  class="foter-section__ul_li"><a href="#" class="foter-section__ul_link">Посещение храмов в горах</a></li>
+            <li  class="foter-section__ul_li"><a href="#" class="foter-section__ul_link">Экстремальные виды туризма</a></li>
+            <li  class="foter-section__ul-li"><a href="#" class="foter-section__ul_link">Походы в джунглях Амазонии</a>
+            <button class="foter-section__button"><span>new</span></button></li>
+            <li  class="foter-section__ul_li"><a href="#" class="foter-section__ul_link">Поездка в Африку</a></li>
+
+          </ul>
+        </div>
+        
+        <div class="foter-section">
+          <h3  class="foter-section__title">Наши услуги</h3>
+          <ul  class="foter-section__ul">
+            <li  class="foter-section__ul_li"><a href="#" class="foter-section__ul_link">Как собрать в долгий поход?</a></li>
+            <li  class="foter-section__ul_li"><a href="#" class="foter-section__ul_link">Жизненно важные предметы для похода</a></li>
+            <li  class="foter-section__ul_li"><a href="#" class="foter-section__ul_link">Медицинская страховка, гарантии безопасности</a></li>
+            <li  class="foter-section__ul_li"><a href="#" class="foter-section__ul_link">Если вы врач - загляните сюда</a></li>
+          
+          </ul>
+        </div>
+      
+        <div class="foter-section2">
+          <p class="foter-section__text">ИП Константинопольский К.К., 2023</p>
+          <p class="foter-section__text">Политика обработки персональных данных</p>
+        </div>
+      </footer>
 
   
 </div>
