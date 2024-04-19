@@ -1,0 +1,25 @@
+.post3 {
+    padding: 50px 0; 
+    margin-top: 0;
+   text-align: center;
+  }
+
+  .swiper1 {
+  width: 100%;
+  height: 800px;
+}
+
+.swiper-wrapper1 {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+}
+.swiper-slide {
+  width: 600px;
+}
+
+.blog {
+ display: grid;
+ grid-template-columns: 2fr 3fr;
+
+}
