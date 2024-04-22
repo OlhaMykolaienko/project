@@ -45,3 +45,71 @@ body {
 //   margin-left: -12px;
 //   margin-right: -12px;
 // }
+
+
+iframe {
+  width: 100%;
+  max-width: 100%;
+}
+
+
+////////хлам
+
+
+// .notify-box {
+//   position: fixed;
+//   top: 10px;
+//   right: 0;
+//   transform: translateX(100%);
+// }
+// .show-notify {
+//   transform: translateX(0);
+// }
+
+
+
+
+
+
+// .hidden {
+//   display: none;
+// }
+
+// /* ==============  */
+// .container {
+//   position: relative;
+// }
+// .cart-item {
+//   background: #f2f1f1;
+//   position: absolute;
+//   top: 10px;
+//   left: 0;
+//   right: 0;
+//   min-height: 100px;
+//   padding: 10px;
+//   border: 1px solid black;
+// }
+// .cart-table {
+//   display: grid;
+//   grid-template-columns: 40px 1fr 100px 100px 180px 100px;
+
+//   border-bottom: 1px solid black;
+//   justify-content: center;
+// }
+// .cart-render,
+// .cart-total {
+//   display: contents;
+//   border-bottom: 0;
+// }
+// .cart-total .cart-table {
+//   border-bottom: 0;
+// }
+// .cart-table > div {
+//   padding: 10px;
+// }
+// .cart-table > div:nth-of-type(5) > input {
+//   width: 100px;
+// }
+
+
+

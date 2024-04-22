@@ -47,6 +47,7 @@
   position: absolute;
   z-index: 0;
   bottom: 0;
+  left: 20%;
   margin: 0 30px;
 
   &__text {
@@ -61,7 +62,16 @@
     background-color: $white;
     padding: 16px 36px 16px 36px;
     border-radius: 4px;
-    width: 70%;
+    width: 60%;
     margin: 20px 0;
+     margin-left: -150px;
+  }
+}
+ 
+.box-scale {
+  transition: 1s;
+
+  &:hover {
+    transform: scale(1.3);
   }
 }
